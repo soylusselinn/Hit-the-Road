@@ -5,7 +5,7 @@ figma prototype link:
 https://www.figma.com/proto/kXWi1UEctr1dsQs7LbYxep/Hit-the-Road?node-id=0-1&t=eF1uA2O5A9PpQPfA-1
 
 for the website:
-unzip the folder
-open run.bat file
-then open "http://127.0.0.1:8000" address on your browser
+unzip the folder,
+open run.bat file,
+then open "http://127.0.0.1:8000" address on your browser,
 to stop the server, click ctrl + c on the terminal window
